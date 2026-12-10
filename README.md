@@ -115,11 +115,11 @@ An AI-powered email assistant that:
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=dark-maj&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="GitHub trophies"/>
+🦈 **Pull Shark** &nbsp;·&nbsp; 🎲 **YOLO**
 
 </div>
 
@@ -129,7 +129,7 @@ An AI-powered email assistant that:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dark-maj&theme=react-dark&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
+<img src="https://ghchart.rshah.org/7F00FF/dark-maj" alt="Contribution chart" width="100%"/>
 
 </div>
 
