@@ -100,14 +100,7 @@ An AI-powered email assistant that:
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=dark-maj&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dark-maj&theme=radical&hide_border=true&layout=compact" alt="Top languages"/>
-
-<br/>
+<div>
 
 <img src="https://streak-stats.demolab.com/?user=dark-maj&theme=radical&hide_border=true" alt="GitHub streak"/>
 
