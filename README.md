@@ -25,4 +25,4 @@
 [![](https://komarev.com/ghpvc/?username=dark-maj&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-i believe there are soem erros can you fix it nicely
+
